@@ -1,0 +1,25 @@
+{
+  "name": "emmanails",
+  "version": "1.0.0",
+  "description": "Site commerce pour des faux-ongles",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MadMatt36/EmmaNails.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MadMatt36/EmmaNails/issues"
+  },
+  "homepage": "https://github.com/MadMatt36/EmmaNails#readme",
+  "dependencies": {
+    "bootstrap": "^5.2.3",
+    "bootstrap-icons": "^1.13.1"
+  }
+}
