@@ -1,0 +1,59 @@
+// Custom.scss
+// Option A: Include all of Bootstrap
+
+// Include any default variable overrides here (though functions won’t be available)
+@use '../node_modules/bootstrap/scss/bootstrap' as * with (
+  $primary: #A0AFB6,
+  $secondary: #A08EA8,
+  $font-family-base: 'Convergence, Single Day'
+);
+
+// Then add additional custom code here
+$primary2: #81A9B4;
+$secondary2: #093A3E;
+$saumon: #FCC0A4;
+$saumon2: #F29AAE;
+
+.bg-secondary2 {
+  background-color: $secondary2 !important;
+  --bs-navbar-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: rgba(255, 255, 255, 0.85);
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-hover-color: rgba(255, 255, 255, 0.85);
+  --bs-nav-link-color: #fff;
+}
+
+.btn-primary2 {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #81A9B4;
+  --bs-btn-border-color: #81A9B4;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: rgb(174.25, 187, 192.95);
+  --bs-btn-hover-border-color: rgb(169.5, 183, 189.3);
+  --bs-btn-focus-shadow-rgb: 136, 149, 155;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: rgb(179, 191, 196.6);
+  --bs-btn-active-border-color: rgb(169.5, 183, 189.3);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #000;
+  --bs-btn-disabled-bg: #81A9B4;
+  --bs-btn-disabled-border-color: #81A9B4;
+}
+.btn-secondary2 {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #093A3E;
+  --bs-btn-border-color: #093A3E;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: rgb(174.25, 187, 192.95);
+  --bs-btn-hover-border-color: rgb(169.5, 183, 189.3);
+  --bs-btn-focus-shadow-rgb: 136, 149, 155;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: rgb(179, 191, 196.6);
+  --bs-btn-active-border-color: rgb(169.5, 183, 189.3);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #093A3E;
+  --bs-btn-disabled-border-color: #093A3E;
+}
+
