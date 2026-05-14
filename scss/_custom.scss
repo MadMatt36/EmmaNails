@@ -4,7 +4,7 @@
 // Include any default variable overrides here (though functions won’t be available)
 @use '../node_modules/bootstrap/scss/bootstrap' as * with (
   $primary: #A0AFB6,
-  $secondary: #A08EA8,
+  $secondary: #A1819E,
   $font-family-base: 'Convergence, Single Day'
 );
 
@@ -13,6 +13,16 @@ $primary2: #81A9B4;
 $secondary2: #093A3E;
 $saumon: #FCC0A4;
 $saumon2: #F29AAE;
+
+.bg-secondary {
+  background-color: $secondary !important;
+  --bs-navbar-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: rgba(255, 255, 255, 0.85);
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-hover-color: rgba(255, 255, 255, 0.85);
+  --bs-nav-link-color: #fff;
+}
 
 .bg-secondary2 {
   background-color: $secondary2 !important;

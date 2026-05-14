@@ -1,7 +1,23 @@
 @use '../node_modules/bootstrap-icons/font/bootstrap-icons';
 @use 'custom' as *;
 
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+main {
+    margin-bottom: 200px; /* same height as the footer */
+}
 
 header {
     color:red;
+}
+
+footer { 
+    padding: 15px;
+    position: absolute;
+    // position: fixed at the bottom of the page
+    bottom: 0;
+    width: 100%;
 }
