@@ -4,7 +4,9 @@
   "description": "Site commerce pour des faux-ongles",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass scss/main.scss scss/main.css",
+    "sass:watch": "sass --watch scss/main.scss scss/main.css"
   },
   "repository": {
     "type": "git",
@@ -21,5 +23,8 @@
   "dependencies": {
     "bootstrap": "^5.2.3",
     "bootstrap-icons": "^1.13.1"
+  },
+  "devDependencies": {
+    "sass": "^1.99.0"
   }
 }

@@ -21,3 +21,43 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
+p {
+    font-family: var(--bs-body-font-family);
+    // voire custom.scss
+}
+
+.titre-scene {
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(/images/ari-kurniawan.jpg);
+        background-repeat: no-repeat;
+        background-position: 90% 35%;
+        background-size: cover;
+        filter: brightness(0.7);
+    }
+
+    *{
+        // Positionnement du contenu devant le ::before
+        position: relative;
+    }
+
+    .titre-scene-content {
+        h1, p {
+            color: white;
+        }
+        height: 500px;
+        top: 50%;
+        left: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
